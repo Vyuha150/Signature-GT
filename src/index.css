@@ -1,0 +1,82 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  --font-display: "Space Grotesk", sans-serif;
+
+  --color-navy-950: #050A14;
+  --color-navy-900: #0a1120;
+  --color-gold-500: #d4af37;
+  --color-gold-400: #e5c158;
+  --color-gold-600: #b8912d;
+  --color-slate-200: #e2e8f0;
+  --color-slate-400: #94a3b8;
+}
+
+:root {
+  background-color: #050A14;
+  color: #e2e8f0;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased text-slate-200 bg-[#050A14];
+    background-image: 
+      radial-gradient(circle at top right, rgba(30, 58, 138, 0.15), transparent 40%),
+      radial-gradient(circle at bottom left, rgba(212, 175, 55, 0.05), transparent 30%);
+    background-attachment: fixed;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight;
+  }
+
+  .serif {
+    @apply font-serif;
+  }
+
+  .text-gold {
+    @apply text-gold-500;
+  }
+
+  .bg-gold {
+    @apply bg-gold-500;
+  }
+
+  .border-gold {
+    @apply border-gold-500;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-navy-950);
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold-500);
+}
+
+.glass {
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #d4af37 0%, #f9ebaf 50%, #b8912d 100%);
+}
+
+.gold-text-gradient {
+  background: linear-gradient(135deg, #d4af37 0%, #f9ebaf 50%, #b8912d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
